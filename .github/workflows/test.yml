@@ -25,11 +25,6 @@ jobs:
           mkdir -p "$(brew --repository)/Library/Taps/digisensus"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/digisensus/homebrew-tap"
 
-      - name: Style and audit
-        run: |
-          brew style digisensus/tap
-          brew audit --cask --strict --online "$CASK"
-
       - name: Install
         run: brew install --cask "$CASK"
 
@@ -39,6 +34,11 @@ jobs:
           test "$(readlink "$(brew --caskroom)"/digisensus-recorder/*/"Digisensus Recorder.app")" = "$APP"
           codesign --verify --deep --strict "$APP"
           spctl --assess --type execute -v "$APP"
+
+      - name: Style and audit
+        run: |
+          brew style digisensus/tap
+          brew audit --cask --strict --online "$CASK"
 
       - name: Uninstall
         run: |
