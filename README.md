@@ -6,7 +6,7 @@
 brew install --cask digisensus/tap/digisensus-recorder
 ```
 
-The cask installs the same signed and notarized app as the [download](https://recorder.digisensus.com/download). The app keeps itself up to date; `brew upgrade` works too.
+It needs a Mac with Apple silicon and macOS 15 Sequoia or later. The cask installs the same signed and notarized app as the [download](https://recorder.digisensus.com/download). The app keeps itself up to date; `brew upgrade` works too.
 
 To remove it, with its settings and library (recordings in your Music folder stay):
 
