@@ -1,6 +1,6 @@
 cask "digisensus-recorder" do
-  version "1.5.0,115"
-  sha256 "a89b8d40d916e87ed1c1899a76c60666a0e2d43fdd52faaee5e0d1b051636d40"
+  version "1.6.0,116"
+  sha256 "c4686fe1f83df59374f198ece24d8d02a09bf212f27a3bed322d40d335ca4daa"
 
   url "https://recorder.digisensus.com/v1/app/releases/#{version.csv.second}/dmg"
   name "Digisensus Recorder"
